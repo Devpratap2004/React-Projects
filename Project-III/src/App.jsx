@@ -1,11 +1,15 @@
 import { useState } from 'react'
+import Header from './components/Header/Header'
+import Footer from './components/Footer/Footer'
 
 
 function App() {
   const [count, setCount] = useState(0)
 
   return (
-    <h1 className='text-3xl font-bold text-center bg-gray-800 text-white p-4 rounded-lg'>React Router Project</h1>
+    <>
+    
+    </>
   )
 }
 
